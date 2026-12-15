@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7a875190-301d-4566-a517-73d69b18b4eb" alt="Silentum Spoofer" width="600">
+  <img src="https://github.com/user-attachments/assets/5cc522c6-e10f-4b75-bc45-8146e7ae309a" alt="Silentum Spoofer" width="600">
   </p>
 
 # 🔱 Silentum Spoofer - HWID Bypass
